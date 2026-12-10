@@ -1,0 +1,809 @@
+{
+  "scenario": "复印室换页单更正：老册 96 张散页；两张改接收条款，一张登记撤回但仍夹在本版；新版已换好两张并抽走撤回页。",
+  "signed_edition": {
+    "id": "GZ-CAB-OLD-2026",
+    "title": "老册（装订员清点中的 96 张散页版次）",
+    "kind": "old",
+    "total_pages": 96,
+    "note": "装订员刚点完第一页时新版送达；老册仍有人在借，本批只签一张单。"
+  },
+  "alternate_edition": {
+    "id": "GZ-CAB-NEW-2026",
+    "title": "新版（已换好两张条款页并抽走撤回页，供下一批借阅）",
+    "kind": "new",
+    "total_pages": 95,
+    "note": "第 7、52 页已换成新条款页，第 90 页已抽走；供下一批借阅直接领册。"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "sheet_id": "OLD-P001",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 2,
+      "sheet_id": "OLD-P002",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 3,
+      "sheet_id": "OLD-P003",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 4,
+      "sheet_id": "OLD-P004",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 5,
+      "sheet_id": "OLD-P005",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 6,
+      "sheet_id": "OLD-P006",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 7,
+      "sheet_id": "OLD-P007",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 8,
+      "sheet_id": "OLD-P008",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 9,
+      "sheet_id": "OLD-P009",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 10,
+      "sheet_id": "OLD-P010",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 11,
+      "sheet_id": "OLD-P011",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 12,
+      "sheet_id": "OLD-P012",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 13,
+      "sheet_id": "OLD-P013",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 14,
+      "sheet_id": "OLD-P014",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 15,
+      "sheet_id": "OLD-P015",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 16,
+      "sheet_id": "OLD-P016",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 17,
+      "sheet_id": "OLD-P017",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 18,
+      "sheet_id": "OLD-P018",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 19,
+      "sheet_id": "OLD-P019",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 20,
+      "sheet_id": "OLD-P020",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 21,
+      "sheet_id": "OLD-P021",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 22,
+      "sheet_id": "OLD-P022",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 23,
+      "sheet_id": "OLD-P023",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 24,
+      "sheet_id": "OLD-P024",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 25,
+      "sheet_id": "OLD-P025",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 26,
+      "sheet_id": "OLD-P026",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 27,
+      "sheet_id": "OLD-P027",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 28,
+      "sheet_id": "OLD-P028",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 29,
+      "sheet_id": "OLD-P029",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 30,
+      "sheet_id": "OLD-P030",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 31,
+      "sheet_id": "OLD-P031",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 32,
+      "sheet_id": "OLD-P032",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 33,
+      "sheet_id": "OLD-P033",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 34,
+      "sheet_id": "OLD-P034",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 35,
+      "sheet_id": "OLD-P035",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 36,
+      "sheet_id": "OLD-P036",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 37,
+      "sheet_id": "OLD-P037",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 38,
+      "sheet_id": "OLD-P038",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 39,
+      "sheet_id": "OLD-P039",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 40,
+      "sheet_id": "OLD-P040",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 41,
+      "sheet_id": "OLD-P041",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 42,
+      "sheet_id": "OLD-P042",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 43,
+      "sheet_id": "OLD-P043",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 44,
+      "sheet_id": "OLD-P044",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 45,
+      "sheet_id": "OLD-P045",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 46,
+      "sheet_id": "OLD-P046",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 47,
+      "sheet_id": "OLD-P047",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 48,
+      "sheet_id": "OLD-P048",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 49,
+      "sheet_id": "OLD-P049",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 50,
+      "sheet_id": "OLD-P050",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 51,
+      "sheet_id": "OLD-P051",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 52,
+      "sheet_id": "OLD-P052",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 53,
+      "sheet_id": "OLD-P053",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 54,
+      "sheet_id": "OLD-P054",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 55,
+      "sheet_id": "OLD-P055",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 56,
+      "sheet_id": "OLD-P056",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 57,
+      "sheet_id": "OLD-P057",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 58,
+      "sheet_id": "OLD-P058",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 59,
+      "sheet_id": "OLD-P059",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 60,
+      "sheet_id": "OLD-P060",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 61,
+      "sheet_id": "OLD-P061",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 62,
+      "sheet_id": "OLD-P062",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 63,
+      "sheet_id": "OLD-P063",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 64,
+      "sheet_id": "OLD-P064",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 65,
+      "sheet_id": "OLD-P065",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 66,
+      "sheet_id": "OLD-P066",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 67,
+      "sheet_id": "OLD-P067",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 68,
+      "sheet_id": "OLD-P068",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 69,
+      "sheet_id": "OLD-P069",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 70,
+      "sheet_id": "OLD-P070",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 71,
+      "sheet_id": "OLD-P071",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 72,
+      "sheet_id": "OLD-P072",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 73,
+      "sheet_id": "OLD-P073",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 74,
+      "sheet_id": "OLD-P074",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 75,
+      "sheet_id": "OLD-P075",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 76,
+      "sheet_id": "OLD-P076",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 77,
+      "sheet_id": "OLD-P077",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 78,
+      "sheet_id": "OLD-P078",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 79,
+      "sheet_id": "OLD-P079",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 80,
+      "sheet_id": "OLD-P080",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 81,
+      "sheet_id": "OLD-P081",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 82,
+      "sheet_id": "OLD-P082",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 83,
+      "sheet_id": "OLD-P083",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 84,
+      "sheet_id": "OLD-P084",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 85,
+      "sheet_id": "OLD-P085",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 86,
+      "sheet_id": "OLD-P086",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 87,
+      "sheet_id": "OLD-P087",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 88,
+      "sheet_id": "OLD-P088",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 89,
+      "sheet_id": "OLD-P089",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 90,
+      "sheet_id": "OLD-P090",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "withdrawn",
+      "present": true
+    },
+    {
+      "page": 91,
+      "sheet_id": "OLD-P091",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 92,
+      "sheet_id": "OLD-P092",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 93,
+      "sheet_id": "OLD-P093",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 94,
+      "sheet_id": "OLD-P094",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 95,
+      "sheet_id": "OLD-P095",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    },
+    {
+      "page": 96,
+      "sheet_id": "OLD-P096",
+      "printed_clause": "JSTK-2025-R1",
+      "registered_clause": "JSTK-2025-R1",
+      "registration": "active",
+      "present": true
+    }
+  ],
+  "term_changes": [
+    {
+      "page": 7,
+      "change_ref": "BG-2026-031",
+      "new_clause": "JSTK-2026-R2",
+      "summary": "接收条款第 3 条改订：交接凭据的接收窗口与附件编号以新版为准"
+    },
+    {
+      "page": 52,
+      "change_ref": "BG-2026-032",
+      "new_clause": "JSTK-2026-R2",
+      "summary": "接收条款第 7 条改订：受控附件查阅说明随新版更换"
+    }
+  ],
+  "withdrawals": [
+    {
+      "page": 90,
+      "withdrawal_ref": "CH-2026-014",
+      "reason": "该页登记撤回（内容作废），但清点时仍夹在老册本版中",
+      "still_in_edition": true
+    }
+  ]
+}

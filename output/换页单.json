@@ -1,0 +1,990 @@
+{
+  "form_id": "HPYD-GZ-CAB-OLD-2026-01",
+  "title": "换页单（勾选结果更正版）",
+  "shift_date": "2026-12-10",
+  "edition": {
+    "id": "GZ-CAB-OLD-2026",
+    "title": "老册（装订员清点中的 96 张散页版次）",
+    "kind": "old",
+    "total_pages": 96,
+    "note": "装订员刚点完第一页时新版送达；老册仍有人在借，本批只签一张单。"
+  },
+  "decision": {
+    "signed_edition_id": "GZ-CAB-OLD-2026",
+    "signed_edition_title": "老册（装订员清点中的 96 张散页版次）",
+    "signed_kind": "old",
+    "alternate_edition_id": "GZ-CAB-NEW-2026",
+    "choose": "old",
+    "one_form_per_shift": true,
+    "reasons": [
+      "清点对象是老册 GZ-CAB-OLD-2026：96 张散页中仍有 2 页接收条款已改（页 [7, 52]，勾作换印）和 1 页登记撤回但仍夹在本版（页 [90]，勾作抽走）。",
+      "老册今天仍有人在借，借阅人凭同版换页单领册/换页，时效要求在本班内闭合。",
+      "复印室已按变更页备纸、装订员已点页，纸料已就绪；签老册即可让借老册的人今天凭同版换页单完成换页。",
+      "新版 GZ-CAB-NEW-2026 送达时已经换好两张条款页、抽走撤回页，本版换页单没有待勾项；它供下一批借阅直接领册。",
+      "若这班签新版，柜台只会给新版借阅人发单，老册的换页按安排要留到下班，与“借老册的人今天就能换页”的当班目标冲突。"
+    ],
+    "counter_instruction": "柜台按换页单写明的版次 GZ-CAB-OLD-2026 发给借老册的借阅人并办理：第 7、52 页按换印备纸换页（共 2 张纸），第 90 页按抽走处理；新版 GZ-CAB-NEW-2026 供下一批借阅直接领册，本班不签新版单。",
+    "consequence_of_signing_new": "新版 GZ-CAB-NEW-2026 可让下一批人直接领册，但老册 GZ-CAB-OLD-2026 的换页要留到下班。"
+  },
+  "rules": [
+    "以本单写明的柜册版次为页号唯一依据；页号只在该版 1..96 内有效。",
+    "照原样重新登记的页一律不勾、不耗纸（纠正“每登 24 张就新增 24 个待换印”的错误聚合）。",
+    "改过接收条款的页按本版页号勾作“换印”，复印室按换印号备纸。",
+    "登记撤回但仍夹在本版柜册里的页按本版页号勾作“抽走”，只抽页、不耗纸。",
+    "新版柜册已落地全部换印与抽走的，不再就新版签本单；本班只签老册一张。"
+  ],
+  "marks": {
+    "reprint_pages": [
+      7,
+      52
+    ],
+    "remove_pages": [
+      90
+    ],
+    "checked_pages": [
+      7,
+      52,
+      90
+    ],
+    "unchecked_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "reprint_count": 2,
+    "remove_count": 1,
+    "unchecked_count": 93,
+    "paper_sheets_required": 2,
+    "paper_note": "只有改接收条款的换印页耗纸；原样登记页不耗纸；抽走页只抽页不印纸。"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P001"
+    },
+    {
+      "page": 2,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P002"
+    },
+    {
+      "page": 3,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P003"
+    },
+    {
+      "page": 4,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P004"
+    },
+    {
+      "page": 5,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P005"
+    },
+    {
+      "page": 6,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P006"
+    },
+    {
+      "page": 7,
+      "checked": true,
+      "mark": "reprint",
+      "label": "换印",
+      "basis": "接收条款已改（BG-2026-031，新版 JSTK-2026-R2）：接收条款第 3 条改订：交接凭据的接收窗口与附件编号以新版为准",
+      "sheet_id": "OLD-P007"
+    },
+    {
+      "page": 8,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P008"
+    },
+    {
+      "page": 9,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P009"
+    },
+    {
+      "page": 10,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P010"
+    },
+    {
+      "page": 11,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P011"
+    },
+    {
+      "page": 12,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P012"
+    },
+    {
+      "page": 13,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P013"
+    },
+    {
+      "page": 14,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P014"
+    },
+    {
+      "page": 15,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P015"
+    },
+    {
+      "page": 16,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P016"
+    },
+    {
+      "page": 17,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P017"
+    },
+    {
+      "page": 18,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P018"
+    },
+    {
+      "page": 19,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P019"
+    },
+    {
+      "page": 20,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P020"
+    },
+    {
+      "page": 21,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P021"
+    },
+    {
+      "page": 22,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P022"
+    },
+    {
+      "page": 23,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P023"
+    },
+    {
+      "page": 24,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P024"
+    },
+    {
+      "page": 25,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P025"
+    },
+    {
+      "page": 26,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P026"
+    },
+    {
+      "page": 27,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P027"
+    },
+    {
+      "page": 28,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P028"
+    },
+    {
+      "page": 29,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P029"
+    },
+    {
+      "page": 30,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P030"
+    },
+    {
+      "page": 31,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P031"
+    },
+    {
+      "page": 32,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P032"
+    },
+    {
+      "page": 33,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P033"
+    },
+    {
+      "page": 34,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P034"
+    },
+    {
+      "page": 35,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P035"
+    },
+    {
+      "page": 36,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P036"
+    },
+    {
+      "page": 37,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P037"
+    },
+    {
+      "page": 38,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P038"
+    },
+    {
+      "page": 39,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P039"
+    },
+    {
+      "page": 40,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P040"
+    },
+    {
+      "page": 41,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P041"
+    },
+    {
+      "page": 42,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P042"
+    },
+    {
+      "page": 43,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P043"
+    },
+    {
+      "page": 44,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P044"
+    },
+    {
+      "page": 45,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P045"
+    },
+    {
+      "page": 46,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P046"
+    },
+    {
+      "page": 47,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P047"
+    },
+    {
+      "page": 48,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P048"
+    },
+    {
+      "page": 49,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P049"
+    },
+    {
+      "page": 50,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P050"
+    },
+    {
+      "page": 51,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P051"
+    },
+    {
+      "page": 52,
+      "checked": true,
+      "mark": "reprint",
+      "label": "换印",
+      "basis": "接收条款已改（BG-2026-032，新版 JSTK-2026-R2）：接收条款第 7 条改订：受控附件查阅说明随新版更换",
+      "sheet_id": "OLD-P052"
+    },
+    {
+      "page": 53,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P053"
+    },
+    {
+      "page": 54,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P054"
+    },
+    {
+      "page": 55,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P055"
+    },
+    {
+      "page": 56,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P056"
+    },
+    {
+      "page": 57,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P057"
+    },
+    {
+      "page": 58,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P058"
+    },
+    {
+      "page": 59,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P059"
+    },
+    {
+      "page": 60,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P060"
+    },
+    {
+      "page": 61,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P061"
+    },
+    {
+      "page": 62,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P062"
+    },
+    {
+      "page": 63,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P063"
+    },
+    {
+      "page": 64,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P064"
+    },
+    {
+      "page": 65,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P065"
+    },
+    {
+      "page": 66,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P066"
+    },
+    {
+      "page": 67,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P067"
+    },
+    {
+      "page": 68,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P068"
+    },
+    {
+      "page": 69,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P069"
+    },
+    {
+      "page": 70,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P070"
+    },
+    {
+      "page": 71,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P071"
+    },
+    {
+      "page": 72,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P072"
+    },
+    {
+      "page": 73,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P073"
+    },
+    {
+      "page": 74,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P074"
+    },
+    {
+      "page": 75,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P075"
+    },
+    {
+      "page": 76,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P076"
+    },
+    {
+      "page": 77,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P077"
+    },
+    {
+      "page": 78,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P078"
+    },
+    {
+      "page": 79,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P079"
+    },
+    {
+      "page": 80,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P080"
+    },
+    {
+      "page": 81,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P081"
+    },
+    {
+      "page": 82,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P082"
+    },
+    {
+      "page": 83,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P083"
+    },
+    {
+      "page": 84,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P084"
+    },
+    {
+      "page": 85,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P085"
+    },
+    {
+      "page": 86,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P086"
+    },
+    {
+      "page": 87,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P087"
+    },
+    {
+      "page": 88,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P088"
+    },
+    {
+      "page": 89,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P089"
+    },
+    {
+      "page": 90,
+      "checked": true,
+      "mark": "remove",
+      "label": "抽走",
+      "basis": "登记撤回（CH-2026-014）：该页登记撤回（内容作废），但清点时仍夹在老册本版中",
+      "sheet_id": "OLD-P090"
+    },
+    {
+      "page": 91,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P091"
+    },
+    {
+      "page": 92,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P092"
+    },
+    {
+      "page": 93,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P093"
+    },
+    {
+      "page": 94,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P094"
+    },
+    {
+      "page": 95,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P095"
+    },
+    {
+      "page": 96,
+      "checked": false,
+      "mark": null,
+      "label": "原样登记·不勾",
+      "basis": "内容照旧，照原样登记，不耗纸",
+      "sheet_id": "OLD-P096"
+    }
+  ],
+  "counting": {
+    "controllers": 6,
+    "concurrency": "6 个文控工作线程 + 共享翻页队列（Queue 原子认领批次）",
+    "page_size": 24,
+    "batch_count": 4,
+    "page_budget_ms": 100.0,
+    "max_page_elapsed_ms": 0.124,
+    "within_page_budget": true,
+    "per_batch": [
+      {
+        "batch_no": 1,
+        "pages": "1-24",
+        "controller": "文控-01",
+        "elapsed_ms": 0.092668,
+        "budget_ok": true,
+        "fingerprint": "48d37d6ff6dafb05"
+      },
+      {
+        "batch_no": 2,
+        "pages": "25-48",
+        "controller": "文控-02",
+        "elapsed_ms": 0.053042,
+        "budget_ok": true,
+        "fingerprint": "d5308ac28b1a30ec"
+      },
+      {
+        "batch_no": 3,
+        "pages": "49-72",
+        "controller": "文控-01",
+        "elapsed_ms": 0.055625,
+        "budget_ok": true,
+        "fingerprint": "73240af23de06975"
+      },
+      {
+        "batch_no": 4,
+        "pages": "73-96",
+        "controller": "文控-02",
+        "elapsed_ms": 0.124001,
+        "budget_ok": true,
+        "fingerprint": "5afa433ebcc16251"
+      }
+    ],
+    "recovery": {
+      "simulated_interruption": true,
+      "interrupt_after_batch": 2,
+      "checkpoint_cursor_after_page": 48,
+      "checkpoint_ceiling_page": 96,
+      "checkpoint_path": "output/.desk-counting-checkpoint.json",
+      "recovered_from_checkpoint": true,
+      "resumed_batches": [
+        3,
+        4
+      ],
+      "final_cursor_after_page": 96
+    }
+  },
+  "verification": {
+    "total_pages": 96,
+    "coverage_complete": true,
+    "sets_match_signed_edition": true,
+    "reprint_pages_match_term_register": true,
+    "remove_pages_match_withdrawal_register_and_physical_scan": true,
+    "recovered_matches_uninterrupted": true,
+    "counts": {
+      "total": 96,
+      "unchanged": 93,
+      "term_changed_reprint": 2,
+      "withdrawn_present_remove": 1
+    }
+  }
+}

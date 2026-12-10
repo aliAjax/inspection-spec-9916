@@ -24,6 +24,21 @@ python3 -m unittest
 正常样例首条结果为 `IS-601`。异常样例命令报告结构化输入错误。
 可在已配置 pytest 的测试环境中运行 `pytest -q`。
 
+## 换页单更正工作台（柜册 96 张场景）
+
+`app/desk/` 把“复印室按换页单勾号备纸、96 张散页、每 24 张一批、6 名文控并发、
+单页 ≤100ms、翻页中断恢复、按柜册版次对账换印号/抽走号”的场景落成可运行实现：
+
+```sh
+python3 tools/build_cabinet_fixture.py
+python3 -m app.desk.cli run --ledger examples/cabinet-96.json --outdir output
+python3 -m unittest tests.test_desk_form -v
+```
+
+结论是这班签老册 `GZ-CAB-OLD-2026`：换印第 7、52 页（两张改接收条款），
+抽走第 90 页（撤回但仍夹在本版），其余 93 页不勾。详见
+[docs/replacement-form.md](docs/replacement-form.md) 与生成的 `output/换页单.md`。
+
 ## 业务流程
 
 - 08:30 从物业文控录入两站点接收清单。
